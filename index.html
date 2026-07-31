@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Story of Us ❤️</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Background Layer for Dynamic Visuals -->
+  <div class="bg-layer" id="bgLayer"></div>
+
+  <!-- Main Container -->
+  <main class="story-container">
+
+    <!-- Scene 11: Moonlit Confession -->
+    <section class="scene active" id="scene11">
+      <div class="content">
+        <div class="moon"></div>
+        <p class="fade-text">"Every time I look into your eyes, I fall in love with you all over again."</p>
+        <button class="btn" id="holdHandBtn">Can I hold your hand? ❤️</button>
+        <div class="photo-frame hidden" id="photoFrame">
+          <!-- Replace 'our-photo.jpg' with your actual image path -->
+          <img src="https://picsum.photos/400/300?romantic" alt="Our Memory" class="fade-in-photo">
+          <button class="btn next-btn" onclick="nextScene(12)">Continue ✨</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scene 12: Slow Dance -->
+    <section class="scene" id="scene12">
+      <div class="content">
+        <p class="fade-text">"If we had only one song to dance to, I'd choose you every time."</p>
+        <div class="silhouettes">
+          <div class="dancer dancer-left"></div>
+          <div class="dancer dancer-right"></div>
+        </div>
+        <button class="btn next-btn" onclick="nextScene(13)">Walk with me ❤️</button>
+      </div>
+    </section>
+
+    <!-- Scene 13: A Tender Question -->
+    <section class="scene" id="scene13">
+      <div class="content">
+        <div class="rose-icon">🌹</div>
+        <p class="fade-text">"May I steal one more hug from my favorite person?"</p>
+        <div class="btn-group">
+          <button class="btn choice-btn" onclick="nextScene(14)">🤗 Yes</button>
+          <button class="btn choice-btn" onclick="nextScene(14)">💖 Always</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scene 14: The Promise -->
+    <section class="scene" id="scene14">
+      <div class="content">
+        <div class="letter-card">
+          <p>"I promise to always respect you, listen to you, and make every moment we share full of love."</p>
+        </div>
+        <button class="btn next-btn" onclick="nextScene(15)">Look into the future 🌅</button>
+      </div>
+    </section>
+
+    <!-- Scene 15: Forever -->
+    <section class="scene" id="scene15">
+      <div class="content">
+        <p class="fade-text">
+          No matter how many tomorrows we get...<br>
+          <span>I hope I get to spend them with you.</span>
+        </p>
+        <div class="glowing-heart">
+          <span class="heart-icon">❤️</span>
+          <h2>I Love You, Kuchupuchu</h2>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
